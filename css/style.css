@@ -127,6 +127,7 @@ img { display: block; width: 100%; height: auto; }
 .tech li + li::before { content: "/"; margin-right: 12px; color: var(--red-on-black); }
 .paper .tech li + li::before { color: var(--red-dark); }
 .project .text-link { border: 1px solid currentColor; min-height: 44px; margin-top: 8px; padding-inline: 10px; text-decoration: none; }
+.project-actions { display: flex; flex-wrap: wrap; column-gap: 8px; }
 .project-image { overflow: hidden; background: var(--coal); aspect-ratio: 8 / 5; }
 .project-image img { height: 100%; object-fit: cover; transition: transform .45s var(--ease); }
 @media (hover: hover) { .project:hover img { transform: scale(1.025); } }
