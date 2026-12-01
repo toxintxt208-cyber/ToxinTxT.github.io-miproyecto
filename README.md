@@ -1,4 +1,6 @@
-# Portafolio Developer Industrial
+# Portafolio web — versión anterior
+
+> Este repositorio conserva la versión anterior. [Visitar el portafolio actual](https://toxintxt208-cyber.github.io/) · [Ver el código actualizado](https://github.com/toxintxt208-cyber/toxintxt208-cyber.github.io)
 
 Portafolio de Yanni josue Huayata Equice. El sitio combina una retícula de doce columnas, tipografía editorial, numeración técnica y un acento carmesí. Está hecho con HTML, CSS y JavaScript nativo.
 
